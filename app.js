@@ -75,12 +75,13 @@ function groupSegments(allowed, service, reservedDisabled, reservedMc) {
       segs.set(id, {
         id, street: f.properties.STREET_NAME, geometry: f.geometry,
         vehicle: 'fordon', allowed: [], service: [], rate: f.properties.PARKING_RATE,
-        meters: null, links: new Set(),
+        meters: null, links: new Set(), raw: [],
       });
     }
     const s = segs.get(id);
     if (f.properties.VF_METER) s.meters = f.properties.VF_METER;
     if (f.properties.RDT_URL) s.links.add(f.properties.RDT_URL);
+    s.raw.push(f.properties);
     return s;
   };
   for (const f of allowed) {
@@ -93,6 +94,76 @@ function groupSegments(allowed, service, reservedDisabled, reservedMc) {
   for (const f of reservedMc) get(f).vehicle = 'motorcykel';
   return [...segs.values()];
 }
+
+// ---------- Verifierat på plats ----------
+
+// Samma fält, i samma ordning, som när verifieringen sparades (data/verified.json).
+const SNAPSHOT_FIELDS = ['CITATION', 'VALID_FROM', 'VF_PLATS_TYP', 'VEHICLE', 'START_WEEKDAY',
+  'START_TIME', 'END_TIME', 'START_MONTH', 'START_DAY', 'END_MONTH', 'END_DAY', 'PARKING_RATE'];
+
+function citySnapshot(seg) {
+  const rows = seg.raw.map((p) => SNAPSHOT_FIELDS.map((k) => (p[k] == null ? '' : String(p[k]))).join('|'));
+  return [...new Set(rows)].sort();
+}
+
+// Kopplar ihop verifieringar med segment och kollar om stadens regler
+// har ändrats sedan dess (då kan skylten vara utbytt).
+function attachVerified(segs, verified) {
+  const byId = new Map(segs.map((s) => [s.id, s]));
+  for (const v of verified) {
+    const seg = byId.get(v.extent_no);
+    if (!seg) { console.warn('Verifierat segment saknas i stadens data:', v.extent_no); continue; }
+    const now = citySnapshot(seg);
+    const then = [...(v.city_snapshot || [])].sort();
+    seg.verified = { ...v, changed: now.join('\n') !== then.join('\n') };
+  }
+}
+
+const shortDate = (iso) => { const [y, m, d] = iso.split('-'); return `${Number(d)}/${Number(m)}-${y.slice(2)}`; };
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function verifiedHtml(seg) {
+  const v = seg.verified;
+  if (!v) return '<span class="badge">Ej verifierad</span>';
+  if (v.changed) {
+    return `<span class="badge warn">Stadens regler ändrade sedan verifiering ${shortDate(v.verified)}</span>
+      <div class="small warntext">Skylten kan ha bytts ut, så fotot och anteckningarna nedan kanske inte gäller längre.</div>`;
+  }
+  return `<span class="badge ok">Verifierad ${shortDate(v.verified)}</span>`;
+}
+
+function verifiedDetails(seg) {
+  const v = seg.verified;
+  if (!v) return '';
+  return `<div class="verified-box${v.changed ? ' stale' : ''}">
+    ${v.side ? `<div><b>Var:</b> ${esc(v.side)}</div>` : ''}
+    ${v.notes ? `<div>${esc(v.notes)}</div>` : ''}
+    ${v.photo ? `<button class="photo-btn" data-photo="${esc(v.photo)}" data-taken="${esc(v.photo_taken || v.verified)}"
+        data-street="${esc(seg.street)}" data-stale="${v.changed ? 1 : ''}">📷 Visa skylten (foto ${shortDate(v.photo_taken || v.verified)})</button>` : ''}
+  </div>`;
+}
+
+// ---------- Fotovisare ----------
+
+function openPhoto(btn) {
+  const box = document.getElementById('lightbox');
+  box.querySelector('img').src = btn.dataset.photo;
+  box.querySelector('img').alt = `Skylt, ${btn.dataset.street}`;
+  box.querySelector('.cap').textContent =
+    `${btn.dataset.street} · foto taget ${shortDate(btn.dataset.taken)}`
+    + (btn.dataset.stale ? ' · OBS: stadens regler har ändrats sedan dess' : '');
+  box.hidden = false;
+}
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest('.photo-btn');
+  if (btn) openPhoto(btn);
+});
+document.getElementById('lightbox').addEventListener('click', () => {
+  document.getElementById('lightbox').hidden = true;
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') document.getElementById('lightbox').hidden = true;
+});
 
 // ---------- Status ----------
 
@@ -140,8 +211,9 @@ function popupHtml(seg, st) {
 
   return `<div class="pop">
     <h3>${seg.street}</h3>
-    <span class="badge">Ej verifierad</span>
+    ${verifiedHtml(seg)}
     <div class="status ${st.color}">${status}</div>
+    ${verifiedDetails(seg)}
     ${uniqueService.length ? `<div><b>Servicetid (förbud):</b><ul>${uniqueService.map((s) => `<li>${s}</li>`).join('')}</ul></div>` : ''}
     ${seg.rate ? `<div class="small"><b>Avgift:</b> ${seg.rate}</div>` : ''}
     ${seg.meters ? `<div class="small">Längd: ${seg.meters} m</div>` : ''}
@@ -233,12 +305,14 @@ setInterval(() => {
 
 (async () => {
   try {
-    const [allowed, service, disabled, mc, meta] = await Promise.all([
+    const [allowed, service, disabled, mc, meta, verified] = await Promise.all([
       loadLayer('ptillaten'), loadLayer('servicedagar'),
       loadLayer('prorelsehindrad'), loadLayer('pmotorcykel'),
       fetch('data/city/meta.json').then((r) => r.json()).catch(() => null),
+      fetch('data/verified.json', { cache: 'no-cache' }).then((r) => r.json()).catch(() => ({ segments: [] })),
     ]);
     segments = groupSegments(allowed, service, disabled, mc);
+    attachVerified(segments, verified.segments || []);
     render();
     const all = L.featureGroup(segLayer.getLayers());
     if (all.getLayers().length) map.fitBounds(all.getBounds(), { padding: [20, 20] });

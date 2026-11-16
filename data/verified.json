@@ -1,0 +1,20 @@
+{
+  "_info": "Segment som är kontrollerade på plats. 'city_snapshot' är stadens regler för segmentet vid verifieringen; om de ändras visar kartan en varning.",
+  "segments": [
+    {
+      "extent_no": 9177,
+      "street": "Rämensvägen",
+      "verified": "2026-11-16",
+      "side": "Norra sidan, raka sträckan öst–väst (inte kurvorna)",
+      "sign_text": "P · Avgift 7–19 (11–17) Taxa 4 · Ej parkering tisd 8–16 1/11–15/5 · Boende År · Betala digitalt",
+      "photo": "photos/ramensvagen-9177-2026-11-16.jpg",
+      "photo_taken": "2026-11-16",
+      "notes": "",
+      "city_snapshot": [
+        "0180 2021-03070|2021-08-18T22:00:00Z|P Avgift, boende|fordon|tisdag|1600|800|11|1|5|15|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn",
+        "0180 2021-03070|2021-08-18T22:00:00Z|P Avgift, boende|fordon||||5|16|10|31|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn",
+        "0180 2021-03070|2021-08-18T22:00:00Z|P Avgift, boende||tisdag|800|1600|11|1|5|15|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn"
+      ]
+    }
+  ]
+}

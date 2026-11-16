@@ -45,3 +45,18 @@ body { font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; 
 .pop .badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 10px; background: #fff3cd; color: #7a5b00; }
 .pop ul { margin: 4px 0; padding-left: 18px; }
 .pop .small { font-size: 12px; color: var(--muted); }
+
+/* Verifiering */
+.pop .badge.ok { background: #d8f3dc; color: #1b5e20; }
+.pop .badge.warn { background: #ffe0e0; color: #8b1a1a; }
+.pop .warntext { color: #8b1a1a; margin-top: 4px; }
+.verified-box { margin: 6px 0; padding: 6px 8px; background: #f4f8f4; border-radius: 8px; font-size: 13px; }
+.verified-box.stale { background: #fbf1f1; opacity: .85; }
+.photo-btn { margin-top: 6px; border: 1px solid #ccc; background: #fff; border-radius: 8px; padding: 5px 9px; font: inherit; font-size: 13px; cursor: pointer; }
+
+#lightbox { position: fixed; inset: 0; z-index: 3000; background: rgba(0,0,0,.88); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px; box-sizing: border-box; cursor: zoom-out; }
+#lightbox[hidden] { display: none; }
+#lightbox figure { margin: 0; text-align: center; }
+#lightbox img { max-width: 100%; max-height: 80vh; border-radius: 6px; }
+#lightbox .cap { color: #eee; font-size: 14px; margin-top: 8px; }
+#lightbox .close { color: #aaa; font-size: 12px; margin-top: 10px; }
