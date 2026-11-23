@@ -2,6 +2,115 @@
  "features": [
   {
    "bbox": [
+    18.04174,
+    59.299417,
+    18.041786,
+    59.299452
+   ],
+   "geometry": {
+    "coordinates": [
+     [
+      18.041786,
+      59.299452
+     ],
+     [
+      18.041772,
+      59.299442
+     ],
+     [
+      18.04176,
+      59.299433
+     ],
+     [
+      18.04174,
+      59.299417
+     ]
+    ],
+    "type": "LineString"
+   },
+   "geometry_name": "GEOMETRY",
+   "id": "LTFR_P_MOTORCYKEL.289",
+   "properties": {
+    "ADDRESS": "<Adress saknas>",
+    "CITATION": "0180 2019-05280",
+    "CITY_DISTRICT": "Årsta",
+    "END_DAY": 31,
+    "END_MONTH": 10,
+    "EXTENT_NO": 4062,
+    "FEATURE_OBJECT_ID": 0,
+    "FEATURE_VERSION_ID": 0,
+    "FID": 289,
+    "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
+    "PARKING_DISTRICT": "Årsta",
+    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
+    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=05280",
+    "START_DAY": 16,
+    "START_MONTH": 5,
+    "STREET_NAME": "Ottsjövägen",
+    "VALID_FROM": "2019-10-29T23:00:00Z",
+    "VF_METER": 5,
+    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
+   },
+   "type": "Feature"
+  },
+  {
+   "bbox": [
+    18.04174,
+    59.299417,
+    18.041786,
+    59.299452
+   ],
+   "geometry": {
+    "coordinates": [
+     [
+      18.041786,
+      59.299452
+     ],
+     [
+      18.041772,
+      59.299442
+     ],
+     [
+      18.04176,
+      59.299433
+     ],
+     [
+      18.04174,
+      59.299417
+     ]
+    ],
+    "type": "LineString"
+   },
+   "geometry_name": "GEOMETRY",
+   "id": "LTFR_P_MOTORCYKEL.290",
+   "properties": {
+    "ADDRESS": "<Adress saknas>",
+    "CITATION": "0180 2019-05280",
+    "CITY_DISTRICT": "Årsta",
+    "END_DAY": 15,
+    "END_MONTH": 5,
+    "END_TIME": 800,
+    "EXTENT_NO": 4062,
+    "FEATURE_OBJECT_ID": 0,
+    "FEATURE_VERSION_ID": 0,
+    "FID": 290,
+    "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
+    "PARKING_DISTRICT": "Årsta",
+    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
+    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=05280",
+    "START_DAY": 1,
+    "START_MONTH": 11,
+    "START_TIME": 1600,
+    "START_WEEKDAY": "måndag",
+    "STREET_NAME": "Ottsjövägen",
+    "VALID_FROM": "2019-10-29T23:00:00Z",
+    "VF_METER": 5,
+    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
+   },
+   "type": "Feature"
+  },
+  {
+   "bbox": [
     18.054834,
     59.296483,
     18.05491,
@@ -25,7 +134,7 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1181",
+   "id": "LTFR_P_MOTORCYKEL.352",
    "properties": {
     "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-02105",
@@ -37,7 +146,7 @@
     "EXTENT_NO": 916,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 1181,
+    "FID": 352,
     "OTHER_INFO": "Servicetid tisdag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -77,7 +186,7 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1182",
+   "id": "LTFR_P_MOTORCYKEL.353",
    "properties": {
     "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-02105",
@@ -89,7 +198,7 @@
     "EXTENT_NO": 916,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 1182,
+    "FID": 353,
     "OTHER_INFO": "Servicetid tisdag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -126,7 +235,7 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1265",
+   "id": "LTFR_P_MOTORCYKEL.508",
    "properties": {
     "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-02106",
@@ -138,7 +247,7 @@
     "EXTENT_NO": 7142,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 1265,
+    "FID": 508,
     "OTHER_INFO": "Servicetid torsdag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -174,7 +283,7 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1266",
+   "id": "LTFR_P_MOTORCYKEL.509",
    "properties": {
     "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-02106",
@@ -186,7 +295,7 @@
     "EXTENT_NO": 7142,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 1266,
+    "FID": 509,
     "OTHER_INFO": "Servicetid torsdag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -198,632 +307,6 @@
     "STREET_NAME": "Bråviksvägen",
     "VALID_FROM": "2019-05-31T22:00:00Z",
     "VF_METER": 4,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.054834,
-    59.296483,
-    18.05491,
-    59.296514
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.05491,
-      59.296483
-     ],
-     [
-      18.05486,
-      59.296503
-     ],
-     [
-      18.054834,
-      59.296514
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1583",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-02105",
-    "CITY_DISTRICT": "Årsta",
-    "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
-    "END_DAY": 31,
-    "END_MONTH": 10,
-    "END_TIME": 1900,
-    "EXTENT_NO": 916,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 1583,
-    "OTHER_INFO": "Servicetid tisdag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=02105",
-    "START_DAY": 16,
-    "START_MONTH": 5,
-    "START_TIME": 700,
-    "STREET_NAME": "Borensvägen",
-    "VALID_FROM": "2019-05-31T22:00:00Z",
-    "VF_METER": 5,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.054834,
-    59.296483,
-    18.05491,
-    59.296514
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.05491,
-      59.296483
-     ],
-     [
-      18.05486,
-      59.296503
-     ],
-     [
-      18.054834,
-      59.296514
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1584",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-02105",
-    "CITY_DISTRICT": "Årsta",
-    "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
-    "END_DAY": 15,
-    "END_MONTH": 5,
-    "END_TIME": 800,
-    "EXTENT_NO": 916,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 1584,
-    "OTHER_INFO": "Servicetid tisdag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=02105",
-    "START_DAY": 1,
-    "START_MONTH": 11,
-    "START_TIME": 1600,
-    "START_WEEKDAY": "tisdag",
-    "STREET_NAME": "Borensvägen",
-    "VALID_FROM": "2019-05-31T22:00:00Z",
-    "VF_METER": 5,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.04174,
-    59.299417,
-    18.041786,
-    59.299452
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.041786,
-      59.299452
-     ],
-     [
-      18.041772,
-      59.299442
-     ],
-     [
-      18.04176,
-      59.299433
-     ],
-     [
-      18.04174,
-      59.299417
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1936",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-05280",
-    "CITY_DISTRICT": "Årsta",
-    "END_DAY": 31,
-    "END_MONTH": 10,
-    "EXTENT_NO": 4062,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 1936,
-    "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=05280",
-    "START_DAY": 16,
-    "START_MONTH": 5,
-    "STREET_NAME": "Ottsjövägen",
-    "VALID_FROM": "2019-10-29T23:00:00Z",
-    "VF_METER": 5,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.04174,
-    59.299417,
-    18.041786,
-    59.299452
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.041786,
-      59.299452
-     ],
-     [
-      18.041772,
-      59.299442
-     ],
-     [
-      18.04176,
-      59.299433
-     ],
-     [
-      18.04174,
-      59.299417
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1937",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-05280",
-    "CITY_DISTRICT": "Årsta",
-    "END_DAY": 15,
-    "END_MONTH": 5,
-    "END_TIME": 800,
-    "EXTENT_NO": 4062,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 1937,
-    "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=05280",
-    "START_DAY": 1,
-    "START_MONTH": 11,
-    "START_TIME": 1600,
-    "START_WEEKDAY": "måndag",
-    "STREET_NAME": "Ottsjövägen",
-    "VALID_FROM": "2019-10-29T23:00:00Z",
-    "VF_METER": 5,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.053812,
-    59.294696,
-    18.053901,
-    59.294713
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.053901,
-      59.294696
-     ],
-     [
-      18.053812,
-      59.294713
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1953",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-02106",
-    "CITY_DISTRICT": "Årsta",
-    "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
-    "END_DAY": 31,
-    "END_MONTH": 10,
-    "END_TIME": 1900,
-    "EXTENT_NO": 7142,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 1953,
-    "OTHER_INFO": "Servicetid torsdag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=02106",
-    "START_DAY": 16,
-    "START_MONTH": 5,
-    "START_TIME": 700,
-    "STREET_NAME": "Bråviksvägen",
-    "VALID_FROM": "2019-05-31T22:00:00Z",
-    "VF_METER": 4,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.053812,
-    59.294696,
-    18.053901,
-    59.294713
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.053901,
-      59.294696
-     ],
-     [
-      18.053812,
-      59.294713
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.1954",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-02106",
-    "CITY_DISTRICT": "Årsta",
-    "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
-    "END_DAY": 15,
-    "END_MONTH": 5,
-    "END_TIME": 800,
-    "EXTENT_NO": 7142,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 1954,
-    "OTHER_INFO": "Servicetid torsdag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=02106",
-    "START_DAY": 1,
-    "START_MONTH": 11,
-    "START_TIME": 1600,
-    "START_WEEKDAY": "torsdag",
-    "STREET_NAME": "Bråviksvägen",
-    "VALID_FROM": "2019-05-31T22:00:00Z",
-    "VF_METER": 4,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.04174,
-    59.299417,
-    18.041786,
-    59.299452
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.041786,
-      59.299452
-     ],
-     [
-      18.041772,
-      59.299442
-     ],
-     [
-      18.04176,
-      59.299433
-     ],
-     [
-      18.04174,
-      59.299417
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.198",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-05280",
-    "CITY_DISTRICT": "Årsta",
-    "END_DAY": 31,
-    "END_MONTH": 10,
-    "EXTENT_NO": 4062,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 198,
-    "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=05280",
-    "START_DAY": 16,
-    "START_MONTH": 5,
-    "STREET_NAME": "Ottsjövägen",
-    "VALID_FROM": "2019-10-29T23:00:00Z",
-    "VF_METER": 5,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.04174,
-    59.299417,
-    18.041786,
-    59.299452
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.041786,
-      59.299452
-     ],
-     [
-      18.041772,
-      59.299442
-     ],
-     [
-      18.04176,
-      59.299433
-     ],
-     [
-      18.04174,
-      59.299417
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.199",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-05280",
-    "CITY_DISTRICT": "Årsta",
-    "END_DAY": 15,
-    "END_MONTH": 5,
-    "END_TIME": 800,
-    "EXTENT_NO": 4062,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 199,
-    "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=05280",
-    "START_DAY": 1,
-    "START_MONTH": 11,
-    "START_TIME": 1600,
-    "START_WEEKDAY": "måndag",
-    "STREET_NAME": "Ottsjövägen",
-    "VALID_FROM": "2019-10-29T23:00:00Z",
-    "VF_METER": 5,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.053812,
-    59.294696,
-    18.053901,
-    59.294713
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.053901,
-      59.294696
-     ],
-     [
-      18.053812,
-      59.294713
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.437",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-02106",
-    "CITY_DISTRICT": "Årsta",
-    "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
-    "END_DAY": 31,
-    "END_MONTH": 10,
-    "END_TIME": 1900,
-    "EXTENT_NO": 7142,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 437,
-    "OTHER_INFO": "Servicetid torsdag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=02106",
-    "START_DAY": 16,
-    "START_MONTH": 5,
-    "START_TIME": 700,
-    "STREET_NAME": "Bråviksvägen",
-    "VALID_FROM": "2019-05-31T22:00:00Z",
-    "VF_METER": 4,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.053812,
-    59.294696,
-    18.053901,
-    59.294713
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.053901,
-      59.294696
-     ],
-     [
-      18.053812,
-      59.294713
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.471",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-02106",
-    "CITY_DISTRICT": "Årsta",
-    "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
-    "END_DAY": 15,
-    "END_MONTH": 5,
-    "END_TIME": 800,
-    "EXTENT_NO": 7142,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 471,
-    "OTHER_INFO": "Servicetid torsdag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=02106",
-    "START_DAY": 1,
-    "START_MONTH": 11,
-    "START_TIME": 1600,
-    "START_WEEKDAY": "torsdag",
-    "STREET_NAME": "Bråviksvägen",
-    "VALID_FROM": "2019-05-31T22:00:00Z",
-    "VF_METER": 4,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.04174,
-    59.299417,
-    18.041786,
-    59.299452
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.041786,
-      59.299452
-     ],
-     [
-      18.041772,
-      59.299442
-     ],
-     [
-      18.04176,
-      59.299433
-     ],
-     [
-      18.04174,
-      59.299417
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.941",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-05280",
-    "CITY_DISTRICT": "Årsta",
-    "END_DAY": 31,
-    "END_MONTH": 10,
-    "EXTENT_NO": 4062,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 941,
-    "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=05280",
-    "START_DAY": 16,
-    "START_MONTH": 5,
-    "STREET_NAME": "Ottsjövägen",
-    "VALID_FROM": "2019-10-29T23:00:00Z",
-    "VF_METER": 5,
-    "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
-   },
-   "type": "Feature"
-  },
-  {
-   "bbox": [
-    18.04174,
-    59.299417,
-    18.041786,
-    59.299452
-   ],
-   "geometry": {
-    "coordinates": [
-     [
-      18.041786,
-      59.299452
-     ],
-     [
-      18.041772,
-      59.299442
-     ],
-     [
-      18.04176,
-      59.299433
-     ],
-     [
-      18.04174,
-      59.299417
-     ]
-    ],
-    "type": "LineString"
-   },
-   "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.942",
-   "properties": {
-    "ADDRESS": "<Adress saknas>",
-    "CITATION": "0180 2019-05280",
-    "CITY_DISTRICT": "Årsta",
-    "END_DAY": 15,
-    "END_MONTH": 5,
-    "END_TIME": 800,
-    "EXTENT_NO": 4062,
-    "FEATURE_OBJECT_ID": 0,
-    "FEATURE_VERSION_ID": 0,
-    "FID": 942,
-    "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
-    "PARKING_DISTRICT": "Årsta",
-    "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
-    "RDT_URL": "https://rdt.transportstyrelsen.se/rdt/AF06_View.aspx?BeslutsMyndighetKod=0180&BeslutadAr=2019&LopNr=05280",
-    "START_DAY": 1,
-    "START_MONTH": 11,
-    "START_TIME": 1600,
-    "START_WEEKDAY": "måndag",
-    "STREET_NAME": "Ottsjövägen",
-    "VALID_FROM": "2019-10-29T23:00:00Z",
-    "VF_METER": 5,
     "VF_PLATS_TYP": "Reserverad p-plats motorcykel boende"
    },
    "type": "Feature"
