@@ -15,6 +15,36 @@
         "0180 2021-03070|2021-08-18T22:00:00Z|P Avgift, boende|fordon||||5|16|10|31|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn",
         "0180 2021-03070|2021-08-18T22:00:00Z|P Avgift, boende||tisdag|800|1600|11|1|5|15|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn"
       ]
+    },
+    {
+      "extent_no": 6541,
+      "street": "Bränningevägen",
+      "verified": "2026-12-04",
+      "side": "Norra sidan (bilarna pekar västerut), från östra änden vid Skedviksvägen till korsningen med Åmänningevägen",
+      "sign_text": "P · Avgift 7–19 (11–17) Taxa 4 · Ej parkering fred 8–16 1/11–15/5 · Boende År · Betala digitalt",
+      "photo": "photos/branningevagen-6541-2026-12-04.jpg",
+      "photo_taken": "2026-12-04",
+      "notes": "",
+      "city_snapshot": [
+        "0180 2016-03105|2017-01-08T23:00:00Z|P Avgift, boende|fordon|fredag|1600|800|11|1|5|15|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn",
+        "0180 2016-03105|2017-01-08T23:00:00Z|P Avgift, boende|fordon||||5|16|10|31|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn",
+        "0180 2016-03105|2017-01-08T23:00:00Z|P Avgift, boende||fredag|800|1600|11|1|5|15|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn"
+      ]
+    },
+    {
+      "extent_no": 1144,
+      "street": "Årstavägen",
+      "verified": "2026-12-03",
+      "side": "Södra sidan, efter laddplatserna och fram till korsningen med Åmänningevägen",
+      "sign_text": "P · Avgift 7–19 (11–17) Taxa 4 · Ej parkering tisd 8–16 1/11–15/5 · Boende År · Betala digitalt",
+      "photo": "photos/arstavagen-1144-2026-12-03.jpg",
+      "photo_taken": "2026-12-03",
+      "notes": "",
+      "city_snapshot": [
+        "0180 2025-06040|2025-12-12T23:00:00Z|P Avgift, boende|fordon|tisdag|1600|800|11|1|5|15|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn",
+        "0180 2025-06040|2025-12-12T23:00:00Z|P Avgift, boende|fordon||||5|16|10|31|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn",
+        "0180 2025-06040|2025-12-12T23:00:00Z|P Avgift, boende||tisdag|800|1600|11|1|5|15|taxa 4: 10 kr/tim vardagar 7-19, dag före helgdag 11-17, Boende: 500 kr/månad eller 35 kr/dygn"
+      ]
     }
   ]
 }
