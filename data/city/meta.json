@@ -1,6 +1,9 @@
 {
-  "fetched_at": "2026-12-07T13:39:39+00:00",
+  "fetched_at": "2026-12-14T19:29:18+00:00",
   "changed": [
+    "ptillaten",
+    "servicedagar",
+    "prorelsehindrad",
     "pmotorcykel"
   ],
   "streets": [
@@ -21,7 +24,7 @@
     "ptillaten": 156,
     "servicedagar": 72,
     "prorelsehindrad": 12,
-    "pmotorcykel": 44,
+    "pmotorcykel": 6,
     "plastbil": 0,
     "pbuss": 0
   }
