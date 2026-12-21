@@ -29,9 +29,8 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.10328",
+   "id": "LTFR_P_MOTORCYKEL.15071",
    "properties": {
-    "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-05280",
     "CITY_DISTRICT": "Årsta",
     "END_DAY": 31,
@@ -39,7 +38,7 @@
     "EXTENT_NO": 4062,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 10328,
+    "FID": 15071,
     "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -82,9 +81,8 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.10329",
+   "id": "LTFR_P_MOTORCYKEL.15072",
    "properties": {
-    "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-05280",
     "CITY_DISTRICT": "Årsta",
     "END_DAY": 15,
@@ -93,7 +91,7 @@
     "EXTENT_NO": 4062,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 10329,
+    "FID": 15072,
     "OTHER_INFO": "Servicetid måndag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -130,9 +128,8 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.10546",
+   "id": "LTFR_P_MOTORCYKEL.15284",
    "properties": {
-    "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-02106",
     "CITY_DISTRICT": "Årsta",
     "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
@@ -142,7 +139,7 @@
     "EXTENT_NO": 7142,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 10546,
+    "FID": 15284,
     "OTHER_INFO": "Servicetid torsdag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -178,9 +175,8 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.10547",
+   "id": "LTFR_P_MOTORCYKEL.15285",
    "properties": {
-    "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-02106",
     "CITY_DISTRICT": "Årsta",
     "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
@@ -190,7 +186,7 @@
     "EXTENT_NO": 7142,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 10547,
+    "FID": 15285,
     "OTHER_INFO": "Servicetid torsdag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -231,9 +227,8 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.10655",
+   "id": "LTFR_P_MOTORCYKEL.15364",
    "properties": {
-    "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-02105",
     "CITY_DISTRICT": "Årsta",
     "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
@@ -243,7 +238,7 @@
     "EXTENT_NO": 916,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 10655,
+    "FID": 15364,
     "OTHER_INFO": "Servicetid tisdag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
@@ -283,9 +278,8 @@
     "type": "LineString"
    },
    "geometry_name": "GEOMETRY",
-   "id": "LTFR_P_MOTORCYKEL.10656",
+   "id": "LTFR_P_MOTORCYKEL.15365",
    "properties": {
-    "ADDRESS": "<Adress saknas>",
     "CITATION": "0180 2019-02105",
     "CITY_DISTRICT": "Årsta",
     "DAY_TYPE": "vardag utom vardag före sön- och helgdag",
@@ -295,7 +289,7 @@
     "EXTENT_NO": 916,
     "FEATURE_OBJECT_ID": 0,
     "FEATURE_VERSION_ID": 0,
-    "FID": 10656,
+    "FID": 15365,
     "OTHER_INFO": "Servicetid tisdag 08:00–16:00 1 november–15 maj",
     "PARKING_DISTRICT": "Årsta",
     "PARKING_RATE": "taxa 14: Vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00,  2,50 kr/tim.",
